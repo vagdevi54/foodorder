@@ -1,0 +1,24 @@
+body{
+    background-image: url(food1.webp);
+}
+form{
+    margin-left: 200px;
+    margin-top: 40px;
+padding-left: 10px;
+    
+    border:solid 1px;
+    
+}
+
+input{
+    border:0cm;
+    color:#ed2424;
+    outline:none;
+    border-bottom-style:none ;
+    border-radius: 10px;
+    border-bottom-width: 5px ;
+   
+}
+
+
+

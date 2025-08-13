@@ -1,0 +1,57 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.obox{
+    border: solid 1px rgb(192, 199, 255);
+    height: 700px;
+    background-image: url(food3.avif);
+    background-repeat: no-repeat;
+    background-size: 1700px 900px;
+
+}
+#in1{
+    border: solid 1px rgb(128, 36, 0) hidden;
+    height: 50px;
+}
+#in2{
+    border: solid 1px rgb(255, 0, 0) hidden;
+    height: 548px;
+    background-size: 40px;
+}
+ul li{
+    border: solid 1px hidden;
+    height: 50px;
+    width: 160px;
+    float: left;
+    text-align: center;
+    line-height: 50px;
+    border-radius: 20px;
+}
+ul{
+    list-style: none;
+}
+ul li a{
+    color: rgb(13, 5, 7);
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+
+}
+ul li:hover{
+    background-color: rgb(0, 255, 247);
+}
+h1{
+    color: rgb(255, 0, 0);
+    text-align: center;
+    font-size: 60px;
+    font-weight: bold;
+    margin: 0px;
+}
+p{
+    text-align: center;
+    color: blue;
+    font-size: 50px;
+    font-weight: bold;
+
+}
